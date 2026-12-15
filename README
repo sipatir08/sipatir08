@@ -1,0 +1,68 @@
+<h1 align="left">Hi, I'm Muhammad Fathir 👋</h1>
+
+<p align="left">
+Backend developer (Go) and QA engineer from Indonesia. I build REST APIs, design databases, and test software so it holds up in production.
+</p>
+
+<p align="left">
+  <a href="https://patirporto.assiaf.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:fathir080604@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://instagram.com/mfthr.08"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://x.com/patirnibos"><img src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
+</p>
+
+---
+
+### About me
+
+- 🛠️ IT Developer intern at **PT Reethau Cipta Energi** (MagangHub)
+- 📚 D4 Informatics Engineering graduate, Universitas Logistik dan Bisnis Internasional (ULBI), Bandung
+- 📖 Founder of **[OniKomik](https://www.onikomik.fun/)**, a digital comic reading platform
+- 🧪 Former QA Automation intern at **Perum DAMRI**: test plans, test cases and 114 UAT items, manual and automated with Katalon Studio
+- 💬 Ask me about Go, REST API design, PostgreSQL, or software testing
+
+---
+
+### Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| **[OniKomik](https://www.onikomik.fun/)** | Comic reading platform with hundreds of titles, some running past 300 chapters | Go, Fiber, Supabase, Cloudflare R2 |
+| **[ASSIAF Donation Portal](https://www.assiaf.com)** | Fullstack donation site for a foundation with 21 API endpoints and live QRIS donations | Go, Vue.js, PostgreSQL |
+| **[Test-MKP](https://github.com/sipatir08/Test-MKP)** | Backend for a cinema ticketing system: system design, DB schema, JWT auth and showtime CRUD | Go, PostgreSQL, pgx, JWT |
+| **[TugasAkhir](https://github.com/sipatir08/TugasAkhir)** | Employee performance prediction with Random Forest, explained with SHAP (final thesis) | Python, scikit-learn, SHAP |
+| **[Portfolio](https://github.com/sipatir08/porto)** | My personal portfolio site | Vue.js, Tailwind CSS |
+
+---
+
+### Tech stack
+
+**Backend**  
+<img src="https://skillicons.dev/icons?i=go,python,js,nodejs&theme=dark" alt="backend languages" />
+
+**Databases & storage**  
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,supabase,firebase,cloudflare&theme=dark" alt="databases" />
+
+**Frontend**  
+<img src="https://skillicons.dev/icons?i=vue,react,tailwind,bootstrap,html,flutter&theme=dark" alt="frontend" />
+
+**Testing & tools**  
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,vscode&theme=dark" alt="tools" />
+<img src="https://img.shields.io/badge/Katalon_Studio-1D4E89?style=for-the-badge&logoColor=white" alt="Katalon Studio" />
+
+---
+
+### GitHub stats
+
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sipatir08&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sipatir08&layout=compact&theme=github_dark&hide_border=true&exclude_repo=Alice3" alt="Top languages" />
+</p>
+
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=sipatir08&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+</p>
+
+---
+
+<p align="left"><i>Open to backend (Go) and QA roles. Feel free to reach out.</i></p>
